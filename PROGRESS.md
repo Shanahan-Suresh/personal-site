@@ -5,5 +5,10 @@ port 4321. The owner approved every change up to here.
 
 ## Owed
 
-- Censorit's BOOTH store link, when the owner sends the URL, as the project's `link` in
-  `src/data/projects.ts`.
+Nothing owed.
+
+## Settled
+
+- The censoring app's card (`id: "censorit"` in `src/data/projects.ts`) has no `link`. The owner
+  keeps the product's store page off this site, so do not add one. The card's text ("Sold on
+  BOOTH") stays as it is: similar apps exist, so it does not point to this one.
