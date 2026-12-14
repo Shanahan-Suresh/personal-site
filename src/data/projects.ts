@@ -61,6 +61,10 @@ const personal: Project[] = [
       alt: "Censorit editor showing Cabanel's The Birth of Venus with two navy manual censor regions and visible Solid Fill settings.",
       caption: "Cabanel's The Birth of Venus (1875), with a little discretion.",
     },
+    link: {
+      label: "See it on BOOTH",
+      href: "https://censorit.booth.pm/items/9176475",
+    },
   },
   {
     id: "mcp",
